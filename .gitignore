@@ -1,0 +1,13 @@
+# 認証情報・秘密鍵
+.env
+credentials.json
+token.json
+
+# ログ
+*.log
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
